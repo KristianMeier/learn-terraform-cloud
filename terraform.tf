@@ -1,18 +1,23 @@
 terraform {
 
-  cloud {
-    organization = "krme-org"
+####
+# Udkommenteres da jeg ikke længere arbejder med CLI-flowet,
+# men istedet med VCS-driven workflow
+####
 
-    workspaces {
-      name = "learn-terraform-cloud"
-    }
-  }
+  # cloud {
+  #   organization = "krme-org"
 
-  required_providers {
-    aws = {
-      source = "hashicorp/aws"
-    }
-  }
+  #   workspaces {
+  #     name = "learn-terraform-cloud"
+  #   }
+  # }
+
+  # required_providers {
+  #   aws = {
+  #     source = "hashicorp/aws"
+  #   }
+  # }
 
   required_version = ">= 0.14.0"
 }
